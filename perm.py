@@ -1,0 +1,8 @@
+fi=open("perm.inp","r")
+fo=open("perm.out","w")
+m=fi.readline()
+a=int(m)
+t=a%10+int(a/10)
+fo.write(str(t))
+fi.close()
+fo.close()
